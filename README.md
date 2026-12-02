@@ -15,6 +15,7 @@ I build AI agents and LLM pipelines that do real work, along with the full-stack
 | [**Aura**](https://github.com/m4rkdevbr/aura-jarvis) | Voice AI assistant for smart glasses, a "Jarvis" on Android with real-time Gemini Live | Kotlin · Android · Gemini Live |
 | [**EduHub Institutional Portal**](https://github.com/m4rkdevbr/eduhub-institutional-portal) | Production full-stack portal: public site, CMS, restricted area and admin with RBAC, JWT refresh rotation and job queues | React 19 · Express · Prisma · PostgreSQL · Redis/BullMQ |
 | [**F20 Smart Cockpit**](https://github.com/m4rkdevbr/f20-smart-cockpit) | Smart cockpit for the BMW 1 Series (F20): 3D dashboard with live OBD-II telemetry and an LLM voice co-pilot (study project) | React · Three.js · Python · FastAPI · Raspberry Pi |
+| [**Aurora AI Workspace**](https://github.com/m4rkdevbr/Mark-Brain) | "Second brain" UI: Gemini chat plus agents, skills, MCP and memory control panels | React 19 · TypeScript · Tailwind 4 · Gemini |
 
 ## 🧰 Tech
 
