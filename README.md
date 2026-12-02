@@ -14,7 +14,7 @@ I build AI agents and LLM pipelines that do real work, along with the full-stack
 | [**PL/pgSQL → Python AI Modernizer**](https://github.com/m4rkdevbr/plpgsql-to-python-ai-modernizer) | Multi-agent LangGraph pipeline that migrates legacy PostgreSQL stored procedures to tested Python. It checks behavioral equivalence against the original DB | Python · LangGraph · OpenRouter · Langfuse · pytest |
 | [**Aura**](https://github.com/m4rkdevbr/aura-jarvis) | Voice AI assistant for smart glasses, a "Jarvis" on Android with real-time Gemini Live | Kotlin · Android · Gemini Live |
 | [**EduHub Institutional Portal**](https://github.com/m4rkdevbr/eduhub-institutional-portal) | Production full-stack portal: public site, CMS, restricted area and admin with RBAC, JWT refresh rotation and job queues | React 19 · Express · Prisma · PostgreSQL · Redis/BullMQ |
-| [**F20 Smart Cockpit**](https://github.com/m4rkdevbr/f20-smart-cockpit) | Study project: 3D car dashboard with live OBD-II telemetry and an LLM co-pilot | React · Three.js · Python · FastAPI · Raspberry Pi |
+| [**F20 Smart Cockpit**](https://github.com/m4rkdevbr/f20-smart-cockpit) | Smart cockpit for the BMW 1 Series (F20): 3D dashboard with live OBD-II telemetry and an LLM voice co-pilot (study project) | React · Three.js · Python · FastAPI · Raspberry Pi |
 
 ## 🧰 Tech
 
