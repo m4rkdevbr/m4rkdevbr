@@ -1,0 +1,28 @@
+# Hi, I'm Fábio Marques 👋
+
+**Full-Stack & AI Engineer** · Brasília, Brazil · Remote · 🇧🇷 Portuguese / 🇺🇸 English
+
+I build AI agents and LLM pipelines that do real work, along with the full-stack products around them: web portals, APIs, mobile apps and automations. I'm currently at Central IT (allocated at DER-DF), and I also do consulting work. I'm studying Software Engineering.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-m4rkdev-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m4rkdev/)
+[![Email](https://img.shields.io/badge/Email-m4rkdev%40outlook.com-0078D4?logo=microsoftoutlook&logoColor=white)](mailto:m4rkdev@outlook.com)
+
+## ⭐ Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**PL/pgSQL → Python AI Modernizer**](https://github.com/m4rkdevbr/plpgsql-to-python-ai-modernizer) | Multi-agent LangGraph pipeline that migrates legacy PostgreSQL stored procedures to tested Python. It checks behavioral equivalence against the original DB | Python · LangGraph · OpenRouter · Langfuse · pytest |
+| [**Aura**](https://github.com/m4rkdevbr/aura-jarvis) | Voice AI assistant for smart glasses, a "Jarvis" on Android with real-time Gemini Live | Kotlin · Android · Gemini Live |
+| [**EduHub Institutional Portal**](https://github.com/m4rkdevbr/eduhub-institutional-portal) | Production full-stack portal: public site, CMS, restricted area and admin with RBAC, JWT refresh rotation and job queues | React 19 · Express · Prisma · PostgreSQL · Redis/BullMQ |
+| [**F20 Smart Cockpit**](https://github.com/m4rkdevbr/f20-smart-cockpit) | Study project: 3D car dashboard with live OBD-II telemetry and an LLM co-pilot | React · Three.js · Python · FastAPI · Raspberry Pi |
+
+## 🧰 Tech
+
+**AI:** LangGraph · LLM agents · RAG · MCP · OpenAI / Gemini / Claude APIs · Langfuse
+**Backend:** Python · FastAPI · Node.js · Express · Prisma · PostgreSQL · PL/pgSQL · Redis
+**Frontend & mobile:** React · TypeScript · Vite · Tailwind · Three.js · Kotlin / Android · Capacitor
+**Ops & automation:** Docker · GitHub Actions · Nginx · PM2 · Linux · Make · Zapier
+
+## 📫 Let's talk
+
+Open to remote roles (Brazil and abroad) in AI engineering and full-stack development. Reach me on [LinkedIn](https://www.linkedin.com/in/m4rkdev/).
